@@ -1,0 +1,8 @@
+{
+  "fixed_lot": 0.01,
+  "risk_pct": 1.0,
+  "layer_count": 3,
+  "layer_distance": 20.0,
+  "max_daily_loss": 5.0,
+  "max_open_trades": 5
+}
