@@ -1,13 +1,38 @@
-# MT5_bridge_telegram_whatsapp
+# 🚀 MT5 Bridge – WhatsApp & Telegram
 
-Your WhatsApp
-     ↓
-Twilio Sandbox (+1 415 523 8886)
-     ↓  (calls your webhook)
-ngrok (https://abc123.ngrok-free.app/webhook)
-     ↓  (tunnels to your PC)
-Flask Bridge (localhost:5000)
-     ↓  (parses command, writes file)
-MT5_Bridge\command.txt
-     ↑  (EA polls every 2 seconds)
-MT5 EA → Executes Trade 🚀
+Trade on **MetaTrader 5** directly from **WhatsApp** or **Telegram**.
+
+## 🔄 Workflow
+
+```text
+📱 WhatsApp / Telegram
+          │
+          ▼
+💬 Twilio Sandbox
+          │
+          ▼
+🌐 ngrok Tunnel
+          │
+          ▼
+🐍 Flask Bridge
+ (Parses commands)
+          │
+          ▼
+📄 command.txt
+          │
+          ▼
+📈 MT5 Expert Advisor
+ (Checks every 2s)
+          │
+          ▼
+✅ Trade Executed
+```
+
+## ⚡ How It Works
+
+* 📱 Send a trading command.
+* 💬 Twilio receives the message.
+* 🌐 ngrok forwards it to Flask.
+* 🐍 Flask saves the command to `command.txt`.
+* 📈 MT5 EA reads the file every **2 seconds**.
+* 🚀 The trade is executed automatically.
